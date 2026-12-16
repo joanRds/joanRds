@@ -60,7 +60,6 @@ Ce qui m'occupe le plus en ce moment :
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=joanRds&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="Stats GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joanRds&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="Langages principaux" />
 
 </div>
 
