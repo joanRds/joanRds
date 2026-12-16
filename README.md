@@ -38,6 +38,7 @@
 | Projet | Description |
 |---|---|
 | **Mini-Internet** | Plateforme de l'[ETH Zürich (Networked Systems Group)](https://github.com/nsg-ethz/mini_internet_project) pour recréer un Internet miniature. En binôme, nous interconnectons nos **AS** (systèmes autonomes) à ceux des autres binômes de la promotion : routage interne **OSPF** et externe **BGP** avec des routeurs virtuels **FRRouting**, switches **Open vSwitch**, **VLANs**, services DNS et Web |
+| [**travel-guide-skill**](https://github.com/joanRds/travel-guide-skill) | Skill pour Claude : un guide de voyage personnel. Il apprend tes goûts (questionnaire ou export Polarsteps), puis cherche vols directs low-cost, dates, fourchettes d'hôtel et activités, et rédige une fiche par destination, en séparant ce qui est confirmé de ce qui est estimé. |
 | [**MakeUrShop**](https://github.com/joanRds/MakeUrShop) | Mise en place de ton site e-commerce en 10 minutes — projet de 4ᵉ année à Polytech Nancy (Vue). Un peu d'IA, mais surtout beaucoup de travail personnel |
 | [**PennyWise**](https://github.com/joanRds/Budget_Management_Mobile_App) | Application de gestion de budget en Kotlin & Jetpack Compose — projet de 4ᵉ année, réalisé avant que l'IA ne s'intègre pleinement à mon workflow (Kotlin) |
 | **DBaaS** | Plateforme de gestion de bases de données — projet de CI/CD à Polytech Nancy *(dépôt privé)* |
