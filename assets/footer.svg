@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-label="Discutons — github.com/joanRds">
+<rect width="880" height="300" fill="#0b0b0c"/>
+<rect x=".5" y=".5" width="879" height="299" fill="none" stroke="#2a2a2e"/>
+<clipPath id="c0"><rect x="0" y="0" width="880" height="40"/></clipPath>
+<rect x="0" y="0" width="880" height="40" fill="#ff7900"/>
+<g clip-path="url(#c0)"><text x="0" y="25" font-family="'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" fill="#0b0b0c" textLength="2400" lengthAdjust="spacing" xml:space="preserve">CYBERSÉCURITÉ ✦ IA GÉNÉRATIVE ✦ MCP ✦ AUTOMATISATION ✦ BGP · OSPF ✦ CONSEIL TECHNICO-COMMERCIAL ✦ CYBERSÉCURITÉ ✦ IA GÉNÉRATIVE ✦ MCP ✦ AUTOMATISATION ✦ BGP · OSPF ✦ CONSEIL TECHNICO-COMMERCIAL ✦ <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="30s" repeatCount="indefinite"/></text></g>
+<text x="30" y="150" font-family="'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="2" fill="#8d8a82">05 · CONTACT</text>
+<text x="26" y="222" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="92" font-weight="800" letter-spacing="-5" fill="#f2efe8">Discutons<tspan fill="#ff7900">.</tspan></text>
+<rect x="600" y="172" width="250" height="44" fill="#ff7900"/>
+<text x="725" y="199" font-family="'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b0b0c">github.com/joanRds ↗</text>
+<line x1="30" y1="252" x2="850" y2="252" stroke="#2a2a2e"/>
+<text x="30" y="279" font-family="'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8d8a82">© 2026 joanRds</text>
+<text x="850" y="279" font-family="'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" text-anchor="end" fill="#8d8a82">Conçu à Nancy, avec l'aide de quelques agents IA</text>
+</svg>
